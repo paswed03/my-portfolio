@@ -1,0 +1,101 @@
+.glass-panel {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+}
+.nav-link {
+    color: #45464d;
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+}
+.nav-link:hover,
+.nav-link:focus-visible,
+.nav-link.is-active {
+    color: #4b41e1;
+}
+.nav-link.is-active {
+    font-weight: 700;
+    border-bottom-color: #4b41e1;
+}
+.card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.08);
+}
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+}
+.gradient-text {
+    background: linear-gradient(135deg, #4b41e1, #645efb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 24px;
+}
+.timeline-line {
+    width: 2px;
+    background-color: #e2e8f0;
+    position: absolute;
+    left: 11px;
+    top: 0;
+    bottom: 0;
+    z-index: 0;
+}
+.timeline-line-screen3::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: #E2E8F0;
+}
+.timeline-dot {
+    position: absolute;
+    left: -5px;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #4b41e1;
+}
+.input-glow:focus {
+    border-color: #4b41e1;
+    box-shadow: 0 0 0 4px rgba(75, 65, 225, 0.1);
+    outline: none;
+}
+.slide-in {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 600ms ease, transform 600ms ease;
+}
+.slide-in.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.form-status {
+    min-height: 1.5rem;
+    font-size: 0.875rem;
+}
+.form-status.is-success {
+    color: #15803d;
+}
+.form-status.is-error {
+    color: #b91c1c;
+}
+button[type="submit"]:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+@media (prefers-reduced-motion: reduce) {
+    .slide-in {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
